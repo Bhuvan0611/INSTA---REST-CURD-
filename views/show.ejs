@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <%= post.insta_ID %>
+    </title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body class="show-page">
+    <h1>
+        <%= post.insta_ID %>
+    </h1>
+    <img src="<%= post.image %>" alt="post image">
+    <h3>
+        <%= post.caption %>
+    </h3>
+    <a href="/posts">Back to all posts</a>
+    <a href="/posts/<%= post.id %>/edit">Edit Post</a>
+</body>
+
+</html>
